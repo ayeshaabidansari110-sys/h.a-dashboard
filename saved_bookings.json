@@ -1,0 +1,10 @@
+[
+    {
+        "customer": "waresha",
+        "service": "Plumbing",
+        "hours": 2.0,
+        "base_cost_pkr": 2000.0,
+        "late_cancel_fee_pkr": 400.0,
+        "total_pkr": 2400.0
+    }
+]
